@@ -1,0 +1,32 @@
+# Conceptual Problems
+
+## Jelaskan apa yang dimaksud dengan NoSQL menggunakan pemahaman yang kalian ketahui !
+> Jawab: database yang tidak mengharuskan hubungan antar data disusun dalam 
+		 tabel terstruktur seperti database relasional
+
+
+## Jelaskan kapan harus menggunakan NoSQL dan Relational Database Management System !
+> Jawab: menggunakan NoSQL saat format data sering berubah, tidak terstruktur, 
+	 	 dan butuh scale out server yang cepat, sementara Relational Database 
+		 saat data sangat terstruktur, membutuhkan relasi tabel yang kompleks, dan wajib 
+		 memiliki integritas tinggi seperti keuangan
+
+## Sebutkan contoh 2 tools/platform NoSQL selain ElasticSearch beserta keunggulan tools/platform tersebut !
+> Jawab: 1. MongoDB, Keunggulan: sangat fleksibel untuk pengembangan aplikasi yang skema datanya sering berubah
+	 	 2. Redis, Keunggulan: super cepat, ideal untuk caching dan analysis real time
+
+## Jelaskan apa yang Anda ketahui dari Airflow menggunakan pemahaman dan bahasa Anda sendiri !
+> Jawab: pengatur alur data atau pipeline. Airflow tidak bertugas utk memproses data, 
+		 melainkan menjadwalkan, mengatur urutan atau DAG, dan memantau tugas
+
+## Jelaskan apa yang Anda ketahui dari Great Expectations menggunakan pemahaman dan bahasa Anda sendiri !
+> Jawab: Sistem Quality Control otomatis untuk data, yang berfungsi utk test dan memastikan data yang 
+		 masuk sudah sesuai aturan atau ekspektasi agar data kotor tidak merusak system
+
+## Jelaskan apa yang Anda ketahui dari Batch Processing menggunakan pemahaman dan bahasa Anda sendiri 
+   (Definisi, Contoh Kasus Penggunaan, Tools, dll) !
+> Jawab: - Definisi: metode di mana data dikumpulkan dulu dalam jumlah besar atau bulk, 
+					 lalu diproses sekaligus pada waktu tertentu 
+	 	 - Contoh: Proses ETL harian jam 3.00 pagi untuk memperbarui dashboard, atau rekap 
+	 		   	   gaji bulanan karyawan
+	 	 - Tools: Apache Spark, Hadoop, atau dijadwalkan lewat Airflow

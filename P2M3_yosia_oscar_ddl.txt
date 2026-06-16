@@ -1,0 +1,21 @@
+-- URL DATASET: https://www.kaggle.com/datasets/navjotkaushal/coffee-sales-dataset
+
+-- DDL
+CREATE TABLE table_m3 (
+    "hour_of_day" INT,
+    "cash_type" VARCHAR(50),
+    "money" FLOAT,
+    "coffee_name" VARCHAR(100),
+    "Time_of_Day" VARCHAR(50),
+    "Weekday" VARCHAR(50),
+    "Month_name" VARCHAR(50),
+    "Weekdaysort" INT,
+    "Monthsort" INT,
+    "Date" VARCHAR(50),
+    "Time" VARCHAR(50)
+);
+
+-- DML
+COPY table_m3 ("hour_of_day", "cash_type", "money", "coffee_name", "Time_of_Day", "Weekday", "Month_name", "Weekdaysort", "Monthsort", "Date", "Time")
+FROM '/var/lib/postgresql/data/P2M3_yosia_oscar_data_raw.csv'
+WITH (FORMAT csv, HEADER true);
